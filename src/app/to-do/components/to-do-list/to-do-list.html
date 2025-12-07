@@ -1,0 +1,10 @@
+<div class="rooms-container">
+  <div class="room-card" *ngFor="let room of toDoData">
+    <h2>{{ room.name }}</h2>
+    <p>ფასი: {{ room.pricePerNight }}GEL</p>
+    <div class="room-images">
+      <img *ngFor="let img of room.images | slice:0:5" [src]="img.source" />
+    </div>
+    <button>RENT</button>
+  </div>
+</div>
